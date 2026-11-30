@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: #fff;
+}
+
+body {
+  background-image: url('images/Download\ Background\,\ Sun\,\ Orange_\ Royalty-Free\ Stock\ Illustration\ Image.jpg');
+  background-size: cover;        /* fills the whole screen */
+  background-position: center;   /* centers the image */
+  background-repeat: no-repeat;  /* no tiling */
+}
+
+
+
+.accord{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    margin: auto;
+    margin-bottom: 100px;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: bolder;
+
+
+    .navlinks{
+        display: flex;
+        gap: 50px;
+
+        a{
+            text-decoration: none;
+            color: #fff;
+        }
+    }
+    
+
+    .check{
+        border-radius: 30px;
+        background-color: #fff;
+        outline: solid blue 2px;
+        padding: 10px;
+
+        
+        a{
+            text-decoration: none;
+            color: blue;
+        }
+    
+    }
+    
+}
+
+.body{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+
+    .first-card{
+        width: 35%;
+        position: relative;
+
+
+        .special{
+            opacity: 0.5;
+        }
+
+        p{
+            white-space: normal;
+            font-size: 20px;
+        }
+        h1{
+            font-size: 4rem
+        }
+
+        .flex1{
+            display: flex;
+            text-align: center;
+            gap: 50px;
+            line-height: 20px;
+            bottom: -85px;
+            position: absolute;
+        }
+    }
+
+    .second-card{
+        position: relative;
+        width: 35%;
+        margin: auto;
+
+        img{
+            width: 350px;
+            margin: -80px;
+            margin-left: 20px;
+            
+        }
+
+    }
+
+    .third-card{
+        width: 30%;
+        line-height: 0px;
+
+        p{
+            line-height: normal;
+            font-size: 18px;
+        }
+        img{
+            width: 290px;
+            line-height: 10px;
+        }
+
+        .details{
+            line-height: 0px;
+            border-radius: 0px 0px 20px 20px;
+            background-color: #333;
+            padding: 20px;
+            text-align: center;
+            width: 73%;
+            font-size: 18px;
+
+            p{
+                line-height: 30px;
+                
+            }
+        }
+    }
+}

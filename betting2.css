@@ -1,0 +1,418 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    /* background-color: black; */
+    gap: 10px;
+    background-color: white;
+    color: black;
+}
+
+.sidebar {
+    width: 250px;
+    height: 140vh;
+    background-color: white;
+    color: black;
+    box-shadow: 2px 1px 14px 0px rgba(0, 0, 0, 0.54);
+    -webkit-box-shadow: 2px 1px 14px 0px rgba(0, 0, 0, 0.54);
+    -moz-box-shadow: 2px 1px 14px 0px rgba(0, 0, 0, 0.54);
+
+
+
+    .logoname {
+        padding: 20px 10px 20px 10px;
+    }
+
+    /* #222121 */
+    .content {
+        display: block;
+
+
+
+        p {
+            padding: 10px 15px;
+
+        }
+
+        .overview {
+
+
+            a:hover {
+                color: blue;
+            }
+
+            :hover {
+                background-color: wheat;
+                border-radius: 20px;
+                transition: 0.3s ease;
+                transform: translateX(-20px);
+                opacity: 1;
+                color: blue;
+            }
+
+            :active {
+                background-color: wheat;
+            }
+
+
+            a {
+                display: block;
+                padding-left: 30px;
+                line-height: 40px;
+                text-decoration: none;
+                color: black;
+
+
+                :hover {
+                    background-color: white;
+                }
+
+                .port {
+                    margin-right: 20px;
+
+                }
+            }
+
+        }
+    }
+}
+
+.second-all {
+    display: block;
+    padding-left: 10px;
+    padding-top: 0px;
+    justify-content: center;
+    padding: 5px;
+    margin-top: 5px;
+    width: 1020px;
+
+    .upper {
+        display: flex;
+        justify-content: space-between;
+        width: 1020px;
+        display: flex;
+
+        margin-bottom: 20px;
+
+        .right-menu {
+            display: flex;
+            gap: 20px;
+
+            #hide_originally {
+                display: none;
+            }
+
+            .right-menu_2 {
+                padding: 7px;
+                border-radius: 10px;
+                background-color: white;
+                height: 38px;
+
+                box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.25);
+                -webkit-box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.25);
+                -moz-box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.25);
+            }
+
+            .hide {
+                font-size: 20px;
+                color: black;
+            }
+        }
+
+        .mesh {
+
+            .mesh_1 {
+                width: 700px;
+                border-radius: 20px;
+                height: 40px;
+
+            }
+        }
+
+        ul {
+            display: flex;
+            gap: 10px;
+        }
+    }
+
+    .resolution {
+        background-image: url("images/moneymachine2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 1020px;
+        height: 250px;
+        margin-top: 20px;
+        opacity: 0.8;
+        margin: 20px 0px 20px 0px;
+        border-radius: 30px;
+        color: white;
+        padding-left: 0px;
+        padding: 30px;
+
+        h1 {
+            font-size: 60pt;
+            padding: 0px;
+            color: white;
+        }
+
+        p {
+            width: 600px;
+            padding: 0px 0px 0px 0px;
+            font-size: 19px;
+            line-height: 20px;
+            color: white;
+            text-shadow: 0.9px 0.9px black;
+        }
+
+        .report {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            position: relative;
+            top: 25px;
+            padding: 20px;
+            margin-bottom: 50px;
+            overflow: hidden;
+
+
+
+
+
+
+
+            a {
+                text-decoration: none;
+                border-radius: 10px;
+                outline: solid white 1px;
+                height: 30px;
+                padding: 15px;
+                color: white;
+                background-color: #f01bf0;
+
+
+
+            }
+
+            #submit_2 {
+                background-color: white;
+                color: black;
+                opacity: 0.8;
+            }
+
+
+        }
+    }
+
+    .card-container2 {
+        margin-top: 0px;
+        display: flex;
+        width: 1020px;
+        justify-content: space-between;
+        gap: 20px;
+
+
+
+        .card {
+            padding-left: 20px;
+            border-radius: 10px;
+            height: 120px;
+            width: 300px;
+            position: relative;
+            padding-top: 0px;
+            padding-right: 0px;
+            padding-bottom: 0px;
+            text-align: none;
+            margin-bottom: 10px;
+            background-color: white;
+            box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.25);
+            -webkit-box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.25);
+            -moz-box-shadow: 0px 0px 14px 4px rgba(0, 0, 0, 0.25);
+
+
+            .plus {
+                position: relative;
+                left: 150px;
+                top: 30px;
+                font-size: 18px;
+                border-radius: 5px;
+                align-items: center;
+                background-color: white;
+                width: 50px;
+                height: 40px;
+                text-align: center;
+                padding: 10px;
+                box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+                -webkit-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+                -moz-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+
+
+            }
+
+            h2 {
+                font-size: 24px;
+                padding-top: 0px;
+                margin-top: 0px;
+                position: relative;
+                bottom: 10px;
+            }
+
+            p,
+            span {
+                font-size: 11px;
+                bottom: 10px;
+                position: relative;
+            }
+
+        }
+
+    }
+
+    .stage {
+        display: flex;
+        justify-content: space-between;
+        background-color: white;
+        border-radius: 10px;
+        width: 40%;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        height: auto;
+        transition: none;
+        transform: none;
+        height: 40px;
+        text-align: center;
+        align-items: center;
+        overflow: hidden;
+        box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+        -webkit-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+        -moz-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+
+        :hover {
+            background-color: blue;
+            border-radius: 10px;
+            color: white;
+
+
+
+
+        }
+
+
+        a {
+            color: black;
+            font-size: 11pt;
+            text-decoration: none;
+            padding: 20px;
+            width: 200px;
+
+
+
+        }
+    }
+
+    .searching-bar {
+        margin-top: 20px;
+        width: 1020px;
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+
+        .first-search_1 {
+            width: 500px;
+            background-color: white;
+            outline: none;
+            color: white;
+        }
+
+        .tag_special {
+            width: 10rem;
+        }
+
+        #tag {
+            padding: 10px 5px;
+            border-radius: 10px;
+            background-color: white;
+            color: black;
+            box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+            -webkit-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+            -moz-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.25);
+        }
+    }
+
+    table {
+        width: 1020px;
+    }
+
+    .transaction {
+        padding-left: none;
+        padding-right: none;
+        display: flex;
+        border-collapse: separate;
+        border-spacing: 0px 12px;
+        color: black;
+        padding: 0px;
+        margin-right: 0;
+        width: 100%;
+        justify-content: space-between;
+
+
+        tr {
+            margin: 0px;
+
+
+            td {
+                padding: 20px;
+                border-collapse: separate;
+                text-align: center;
+            }
+
+            :first-child {
+                border-top-left-radius: 12px;
+                border-bottom-left-radius: 12px;
+
+            }
+
+            :last-child {
+                border-top-right-radius: 12px;
+                border-bottom-right-radius: 12px;
+            }
+        }
+    }
+
+
+    .johk {
+        background-color: white;
+        box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.45);
+        -webkit-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.45);
+        -moz-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.45);
+    }
+
+
+    tr {
+        width: 1020px;
+        border-collapse: collapse;
+        margin: 0px;
+
+        th {
+            padding: 0px 20px 0px 0px;
+            text-align: center;
+            text-align: center;
+
+        }
+
+
+
+
+    }
+}
+
+
+
+
+.active {
+    background-color: pink;
+    border-radius: 5px;
+}

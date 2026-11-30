@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("images/desert.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    width: 80%;
+    margin: auto;
+    position: relative;
+    top: 20px;
+
+    .navbar {
+        display: flex;
+        gap: 50px;
+        position: relative;
+        left: 300px;
+    }
+
+    .dropdown-menu {
+        position: relative;
+        left: 20px;
+    }
+
+
+    a {
+        text-decoration: none;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+}
+
+.everything {
+    display: flex;
+    width: 75%;
+    margin: auto;
+    gap: 10px;
+
+
+    .about {
+        width: 55%;
+        font-family: Helvetica, sans-serif;
+        color: white;
+        position: relative;
+        top: 150px;
+    }
+
+    h1 {
+        font-weight: 900;
+        font-size: 70px;
+    }
+
+    p {
+        font-size: 10px;
+    }
+
+    .button a {
+        border-radius: 50px;
+        color: black;
+        background-color: lightblue;
+        text-decoration: none;
+        padding: 15px 45px;
+        font-size: 10px;
+
+
+    }
+
+    .cards1 {
+        width: 25%;
+        padding: 0px 0px 0px 10px;
+        height: 5vh;
+        text-shadow: 0px 0px 5px black;
+        transition: transform 0.5s;
+
+        :hover {
+            transform: translateX(-10px);
+        }
+
+
+    }
+
+    .first {
+        height: 40vh;
+        color: white;
+
+
+        padding: 5px;
+        margin: 0px 10px 20px 0px;
+
+        text-shadow: 0px 0px 5px black;
+        transition: none;
+
+        :hover {
+            transform: none;
+        }
+
+    }
+
+    #f1,
+    #f2,
+    #f3,
+    #f4 {
+        background-size: cover;
+        background-repeat: no-repeat;
+        border-radius: 10px;
+    }
+
+    #f1 {
+        background-image: url("images/desert.png");
+    }
+
+    #f3 {
+        background-image: url("images/pic-1\ -\ Copy.png");
+    }
+
+    #f4 {
+        background-image: url("images/pic-3\ -\ Copy.png");
+    }
+
+    #f2 {
+        background-image: url("images/pic-3\ -\ Copy.png");
+    }
+
+
+
+
+
+
+}
